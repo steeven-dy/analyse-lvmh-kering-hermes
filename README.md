@@ -21,4 +21,4 @@ lecture et partage avec attribution autorisés ; modification et usage
 commercial interdits. Code (simulateur, scripts) : **tous droits réservés**.
 Voir `LICENSE`, `LICENSE-CODE` et `LICENCES.md`.
 
-*Build v1.3.0-1d947caf - 2026-12-07. Analyse personnelle, ne constitue pas un conseil en investissement.*
+*Build v2.0.0-60a7f893 - 2026-12-07. Analyse personnelle, ne constitue pas un conseil en investissement.*

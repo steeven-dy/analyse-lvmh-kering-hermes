@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Si vous citez ou partagez ce travail, citez-le sous cette forme (contenu : CC BY-NC-ND 4.0 ; code : tous droits réservés - voir LICENCES.md)."
-title: "Analyse comparative d'investissement - LVMH, Kering, Hermès (2020-2025 + S1 2026)"
+title: "Analyse comparative d'investissement - LVMH, Kering, Hermès (2020-2025 + S1 et T3 2026)"
 abstract: >-
   Diagnostic fondamental, valorisation multi-modèles (DCF/FCFF, DDM, multiples,
   patrimonial, mixte, EVA/MVA/TSR), analyse du risque (bêta, MEDAF, alpha de
@@ -14,8 +14,8 @@ authors:
     given-names: "Steeven Joachim Tagnon"
     alias: "steeven-dy"
     email: "steeven.dyo@gmail.com"
-version: 1.0.0
-date-released: 2026-09-27
+version: 2.0.0
+date-released: 2026-12-07
 license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/steeven-dy/analyse-lvmh-kering-hermes"
 url: "https://steeven-dy.github.io/analyse-lvmh-kering-hermes/"
