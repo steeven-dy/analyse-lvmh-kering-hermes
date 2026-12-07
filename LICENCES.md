@@ -1,6 +1,6 @@
-# Licences du projet — à lire avant toute réutilisation
+# Licences du projet - à lire avant toute réutilisation
 
-Projet de **Steeven DOSSOU-YOVO** (sep. 2026) — <https://github.com/steeven-dy/analyse-lvmh-kering-hermes>.
+Projet de **Steeven DOSSOU-YOVO** (sep. 2026) - <https://github.com/steeven-dy/analyse-lvmh-kering-hermes>.
 Deux régimes distincts s'appliquent selon la nature de l'élément.
 
 | Élément | Licence | Vous pouvez | Vous ne pouvez pas |

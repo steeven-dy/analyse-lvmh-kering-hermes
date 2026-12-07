@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Si vous citez ou partagez ce travail, citez-le sous cette forme (contenu : CC BY-NC-ND 4.0 ; code : tous droits réservés — voir LICENCES.md)."
-title: "Analyse comparative d'investissement — LVMH, Kering, Hermès (2020-2025 + S1 2026)"
+message: "Si vous citez ou partagez ce travail, citez-le sous cette forme (contenu : CC BY-NC-ND 4.0 ; code : tous droits réservés - voir LICENCES.md)."
+title: "Analyse comparative d'investissement - LVMH, Kering, Hermès (2020-2025 + S1 2026)"
 abstract: >-
   Diagnostic fondamental, valorisation multi-modèles (DCF/FCFF, DDM, multiples,
   patrimonial, mixte, EVA/MVA/TSR), analyse du risque (bêta, MEDAF, alpha de
@@ -33,5 +33,5 @@ notes: >-
   Le code (scripts et simulateur, y compris minifié) est en tous droits
   réservés : consultation et exécution autorisées, réutilisation et
   modification interdites (LICENSE-CODE). Le contenu est publié sous
-  CC BY-NC-ND 4.0 (LICENSE). Analyse personnelle — ne constitue pas un
+  CC BY-NC-ND 4.0 (LICENSE). Analyse personnelle - ne constitue pas un
   conseil en investissement.
